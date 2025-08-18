@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./bootstrap.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+
+
+
+  <!-- ✅ Navbar Start -->
+  <nav class="navbar navbar-expand-lg bg-white border-bottom py-3">
+    <div class="container d-flex flex-wrap justify-content-center align-items-center gap-4">
+
+      <!-- Logo -->
+      <a class="navbar-brand" href="#">
+        <img src="./images/sweet-bakery-180x180 (1).png" alt="Logo" class="logo-img ms-5 ">
+      </a>
+
+      <!-- Toggler (hamburger for mobile) -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navbar Links, Socials, Button -->
+      <div class="collapse navbar-collapse justify-content-center text-center" id="navbarSupportedContent">
+
+        <!-- Nav links -->
+        <ul class="navbar-nav flex-col mb-2 mb-lg-0 me-5">
+          <li class="nav-item mx-2">
+            <a class="nav-link active" href="#">Home</a>
+          </li>
+          <li class="nav-item mx-2">
+            <a class="nav-link" href="#">Blog</a>
+          </li>
+          <li class="nav-item mx-2">
+            <a class="nav-link" href="#">Shop</a>
+          </li>
+          <li class="nav-item mx-2">
+            <a class="nav-link" href="#">Contacts</a>
+          </li>
+        </ul>
+
+        <!-- Social Icons -->
+        <div class="d-flex text-center justify-content-center align-items-center mx-3">
+          <a href="#" class="text-dark px-2"><i class="fab fa-google-plus-g"></i></a>
+          <a href="#" class="text-dark px-2"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="text-dark px-2"><i class="fab fa-facebook-f"></i></a>
+        </div>
+
+        <!-- Order Button -->
+        <button class="btn btn-info text-white rounded-pill px-4 ms-5">Make an Order</button>
+
+      </div>
+    </div>
+  </nav>
+  <!-- ✅ Navbar End -->
+  <!-- hero sec -->
+  <div id="bakeryCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
+        <img src="./images/andy-li-RndRFJ1v1kk-unsplash.jpg" class="d-block w-100" alt="Slide 1">
+        <div class="carousel-caption d-block">
+          <h1 class="mb-3">Welcome <br> to Sweet Bakery</h1>
+          <p>
+            <strong>Opening Hours</strong><br>
+            Monday–Friday: 07:30 AM – 23:00 PM<br>
+            Weekends: 07:30 AM – 03:00 PM
+          </p>
+          <a href="#" class="btn btn-custom fs-5 mt-5">Order Sweets!</a>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item active">
+        <img src="./images/bakery-1920x1280.jpg" class="d-block w-100" alt="">
+        <div class="carousel-caption  d-block">
+          <h1 class="mb-3">Enjoy Our Food Expirience</h1>
+          <p>We offer a large assortment from cakes to small pastries</p>
+          <a href="#" class="btn btn-custom fs-5 mt-5">Order Sweets!</a>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="carousel-item active">
+        <img src="./images/bakery2-1920x1280.jpg" class="d-block w-100" alt="Slide 3">
+        <div class="carousel-caption  d-block">
+          <h1 class="mb-3">Yummy Delicious Сakes</h1>
+          <p>We accept orders for birthdays, weddings and celebrations</p>
+          <a href="#" class="btn btn-custom fs-5 mt-5">Order Sweets</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Left and Right Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#bakeryCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#bakeryCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <!-- cards section -->
+  <section class="specialties-section">
+    <div class="container text-center">
+      <h2 class="mb-5 fw-bold">Our Specialties</h2>
+      <div class="row justify-content-center">
+
+        <!-- 1 -->
+        <div class="col-12 col-sm-6 col-md-4 specialty-box">
+          <img src="./images/bakery5-340x227.jpg" alt="Cupcakes">
+          <h5>Cupcakes</h5>
+        </div>
+
+        <!-- 2 -->
+        <div class="col-12 col-sm-6 col-md-4 specialty-box">
+          <img src="./images/bakery6-340x227.jpg" alt="Macarons">
+          <h5>Macarons</h5>
+        </div>
+
+        <!-- 3 -->
+        <div class="col-12 col-sm-6 col-md-4 specialty-box">
+          <img src="./images/bakery8-406x271.jpg" alt="Small Cakes">
+          <h5>Small Cakes</h5>
+        </div>
+
+        <!-- 4 -->
+        <div class="col-12 col-sm-6 col-md-4 specialty-box">
+          <img src="./images/bakery9-406x271.jpg" alt="Croissants">
+          <h5>Croissants</h5>
+        </div>
+
+        <!-- 5 -->
+        <div class="col-12 col-sm-6 col-md-4 specialty-box">
+          <img src="./images/bakery10-406x271.jpg" alt="Apple Pie">
+          <h5>Apple Pie</h5>
+        </div>
+
+        <!-- 6 -->
+        <div class="col-12 col-sm-6 col-md-4 specialty-box">
+          <img src="./images/bakery11-406x271.jpg" alt="Cheesecake">
+          <h5>Cheesecake</h5>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- section -->
+  <section class="text-center text-white py-5" style="background: rgba(0, 173, 181, 0.85);">
+    <div class="container">
+      <div class="p-5 rounded border border-white">
+        <i class="fa fa-birthday-cake fa-3x mb-3"></i>
+        <h2 class="fw-bold">Magic Processing</h2>
+        <p class="lead">Lorem ipsum dolor sit amet, consectetur adipisicing elit...</p>
+        <a href="#" class="btn btn-outline-light btn-lg mt-3 rounded-pill">Discover More</a>
+      </div>
+    </div>
+  </section>
+  <!-- 2nd cards sec -->
+  <section class="py-5 text-center">
+    <div class="container">
+      <!-- Icon and Heading -->
+      <div class="mb-4">
+        <i class="fa fa-birthday-cake fa-3x text-pink"></i> <!-- Font Awesome icon -->
+        <h2 class="fw-bold mt-3">Our Creations</h2>
+      </div>
+
+      <!-- Image Grid -->
+      <div class="row g-3">
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <img src="./images/bakery13-1200x800-800x53301.jpg" class="img-fluid rounded" alt="Cake 1">
+        </div>
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <img src="./images/bakery14-1200x8002.jpg" class="img-fluid rounded" alt="Cake 2">
+        </div>
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <img src="./images/bakery15-1200x8003.jpg" class="img-fluid rounded" alt="Cake 3">
+        </div>
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <img src="./images/bakery16-1200x8004.jpg" class="img-fluid rounded" alt="Cake 4">
+        </div>
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <img src="./images/bakery17-1200x8005.jpg" class="img-fluid rounded" alt="Cake 5">
+        </div>
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <img src="./images/bakery18-1200x8006.jpg" class="img-fluid rounded" alt="Cake 6">
+        </div>
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <img src="./images/bakery19-1200x800-800x5337.jpg" class="img-fluid rounded" alt="Cake 7">
+        </div>
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+          <img src="./images/bakery20-1200x8008.jpg" class="img-fluid rounded" alt="Cake 8">
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- section -->
+  <section class="py-5 text-center text-dark" style="background: url('bg.jpg') center/cover no-repeat;">
+    <div class="container">
+      <!-- Heading -->
+      <div class="mb-4">
+        <i class="fa fa-birthday-cake fa-3x text-pink"></i>
+        <h2 class="fw-bold mt-2">Recipes For You</h2>
+      </div>
+
+      <!-- Carousel -->
+      <div id="recipeCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+
+          <!-- Slide 1 -->
+          <div class="carousel-item active">
+            <div class="d-flex flex-column align-items-center">
+              <h5><strong>Ingredients:</strong></h5>
+              <p>1 punnet of raspberries<br>
+                a little icing sugar<br>
+                1 peach, sliced<br>
+                vanilla ice cream</p>
+              <img src="./images/bakery23-240x241.jpg" class="rounded-circle my-3" width="100" height="100"
+                alt="Melba Sundaes">
+              <h5 class="fw-bold">Melba sundaes</h5>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-item active">
+            <div class="d-flex flex-column align-items-center">
+              <h5><strong>Ingredients:</strong></h5>
+              <p>200g caster sugar (golden is fine) <br>
+                100g dark brown sugar <br>
+                300ml double cream <br>
+                125g butter, cubed <br>
+                1 tsp vanilla extract</p>
+              <img src="./images/bakery21-240x240.jpg" class="rounded-circle my-3" width="100" height="100"
+                alt="Melba Sundaes">
+              <h5 class="fw-bold">Chewy Toffees</h5>
+            </div>
+          </div>
+          <!-- slide 3 -->
+          <div class="carousel-item active">
+            <div class="d-flex flex-column align-items-center">
+              <h5><strong>Ingredients:</strong></h5>
+              <p>6 large Bramley apples, finely sliced
+                200g unsalted butter <br>
+                140g raisins <br>
+                100g soft brown sugar <br>
+                4 eggs <br>
+                200g self-raising flour <br>
+              </p>
+              <img src="./images/bakery22-1-240x242.jpg" class="rounded-circle my-3" width="100" height="100"
+                alt="Melba Sundaes">
+              <h5 class="fw-bold">Eve's Pudding</h5>
+            </div>
+          </div>
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#recipeCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" style="filter: invert(70%)"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#recipeCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" style="filter: invert(70%)"></span>
+          </button>
+        </div>
+      </div>
+  </section>
+<!-- costomer sec -->
+<section class="py-5 text-white text-center" style="background: linear-gradient(rgba(255, 108, 134, 0.8), rgba(255, 108, 134, 0.8)), url('bg.jpg') center/cover no-repeat;">
+  <div class="container">
+    <h1 class="mb-5 fw-bold">Clients Say</h1>
+    <div class="row g-4">
+
+      <!-- Testimonial 1 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <img src="./images/face6.jpg" class="rounded-circle mb-3" width="80" height="80" alt="Anna White">
+        <p>Quas magni ab officia vero aperiam voluptate eaque deleniti, quae aliquam, est!</p>
+        <h6 class="fw-bold mb-0">Anna White</h6>
+        <small>Customer</small>
+      </div>
+
+      <!-- Testimonial 2 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <img src="./images/face7.jpg" class="rounded-circle mb-3" width="80" height="80" alt="Liza Green">
+        <p>Qui id autem reprehenderit porro, amet unde quia eligendi repudiandae! Quaerat, nesciunt.</p>
+        <h6 class="fw-bold mb-0">Liza Green</h6>
+        <small>Customer</small>
+      </div>
+
+      <!-- Testimonial 3 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <img src="./images/face8.jpg" class="rounded-circle mb-3" width="80" height="80" alt="Kate Gray">
+        <p>Assumenda numquam, minima sapiente enim tempore modi autem obcaecati voluptatum, natus sequi.</p>
+        <h6 class="fw-bold mb-0">Kate Gray</h6>
+        <small>Customer</small>
+      </div>
+
+      <!-- Testimonial 4 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <img src="./images/face9.jpg" class="rounded-circle mb-3" width="80" height="80" alt="David Black">
+        <p>Numquam quisquam libero quam veritatis. Asperiores voluptate quos illo debitis aperiam?</p>
+        <h6 class="fw-bold mb-0">David Black</h6>
+        <small>Customer</small>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- prise sec -->
+  <div class="container">
+    <h1 class="text-start mt-5">Our Special Cakes</h1>
+    <div class="row">
+      <div class="col-lg-8">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Goods</th>
+              <th>Price</th>
+              <th>Amount (g)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Almond Cookie</td><td>$36.18</td><td>100</td></tr>
+            <tr><td>Apple Pie</td><td>$20</td><td>2100</td></tr>
+            <tr><td>Baklava</td><td>$37.35</td><td>150</td></tr>
+            <tr><td>Banana Split</td><td>$3</td><td>130</td></tr>
+            <tr><td>Biscuit</td><td>$4</td><td>230</td></tr>
+            <tr><td>Blueberry Muffin</td><td>$6.75</td><td>90</td></tr>
+            <tr><td>Brownie</td><td>$30</td><td>2300</td></tr>
+            <tr><td>Butterscotch</td><td>$10</td><td>100</td></tr>
+            <tr><td>Chocolate Cake</td><td>$33</td><td>1900</td></tr>
+            <tr><td>Chocolate Spread</td><td>$17</td><td>100</td></tr>
+            <tr><td>Cinnamon Roll</td><td>$20</td><td>80</td></tr>
+            <tr><td>Cream Pie</td><td>$31</td><td>1500</td></tr>
+            <tr><td>Doughnut</td><td>$1.5</td><td>90</td></tr>
+            <tr><td><i>and etc.</i></td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="col-lg-4">
+        <div class="info-box">
+          <h5>Have a Questions?</h5>
+          <p class="text-success">Please call us and we will answer you.</p>
+          <p><strong>Phone:</strong><br><a href="tel:+71234567890">+7 (123) 456–78–90</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+<!-- Newsletter Section -->
+<section class="newsletter custom-bg">
+  <div class="container newsletter-content">
+    <h2 class="fw-bold display-5">Get Our Sweet News</h2>
+    <form class="row justify-content-center mt-4">
+      <div class="col-md-4">
+        <input type="email" class="form-control" placeholder="Your email address">
+      </div>
+      <div class="col-md-2">
+        <button class="btn btn-subscribe w-100">Subscribe</button>
+      </div>
+    </form>
+    <div class="mt-5">
+      <p class="text-uppercase mb-2">Follow us</p>
+      <div class="social-icons">
+        <i class="fab fa-youtube"></i>
+        <i class="fab fa-pinterest-p"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-facebook-f"></i>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="container">
+    <div class="mb-3">
+      <a href="#">About us</a>
+      <a href="#">Vacancies</a>
+      <a href="#">Contacts</a>
+      <a href="#">Make an Order</a>
+    </div>
+    <div class="mb-2">
+      <img src="./images/sweet-bakery-180x180 (1).png" alt="Logo" class="footer-logo">
+    </div>
+    <p>© Copyright 2020 Mobirise – All Rights Reserved</p>
+  </div>
+</footer>
+
+
+
+
+
+
+  <script src="./bootstrap.js"></script>
+</body>
+
+</html>

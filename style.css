@@ -1,0 +1,239 @@
+
+    .logo-img{
+      width: 150px;
+      height: 150px;
+   
+      
+    }
+/* hero */
+   .carousel-caption {
+      text-align: left;
+      bottom: 25%;
+    }
+
+    .carousel-caption h1 {
+      font-weight: bold;
+      font-size: 3rem;
+    }
+
+    .carousel-caption p {
+      font-size: 1.2rem;
+    }
+
+    .btn-custom {
+      background-color: #4de0cc;
+      color: white;
+      padding: 10px 25px;
+      border: none;
+      border-radius: 25px;
+      font-weight: bold;
+    }
+
+    /* Center the arrows vertically */
+    .carousel-control-prev,
+    .carousel-control-next {
+      top: 50%;
+      transform: translateY(-50%);
+      width: 5%;
+    }
+    @media (max-width: 768px) {
+  .carousel-caption {
+    text-align: center;
+    bottom: 10%;
+  }
+
+  .carousel-caption h1 {
+    font-size: 2rem;
+  }
+
+  .carousel-caption p {
+    font-size: 1rem;
+  }
+
+  .btn-custom {
+    font-size: 0.9rem;
+    padding: 8px 20px;
+  }
+
+
+.carousel-item::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0, 0, 0, 0.3); /* Optional dark overlay */
+  z-index: 1;
+}
+
+.carousel-caption {
+  position: absolute;
+  z-index: 2;
+  color: white;
+}
+/* cards section */
+     margin: 0;
+      padding: 0;
+    }
+
+    .specialties-section {
+      position: relative;
+      padding: 60px 15px;
+      z-index: 1;
+      overflow: hidden;
+    }
+
+    /* Background image + blur */
+    .specialties-section::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background-image: url('https://images.unsplash.com/photo-1606788075761-4693e43f21f3?fit=crop&w=1600&q=80'); /* Replace this */
+      background-size: cover;
+      background-position: center;
+      filter: blur(8px);
+      opacity: 0.2;
+      z-index: -1;
+    }
+
+    .specialty-box {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .specialty-box img {
+      width: 100%;
+      max-width: 180px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      transition: transform 0.3s ease;
+    }
+
+    .specialty-box img:hover {
+      transform: scale(1.05);
+    }
+
+    .specialty-box h5 {
+      margin-top: 10px;
+      font-size: 1.1rem;
+    }
+/* 2nd cards sec */
+.text-pink {
+  color: #ff4c93; /* ya jo bhi aapka theme color ho */
+}
+
+/* prise sec */
+    padding: 40px;
+      background-color:#ffff;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    h2 {
+      font-weight: 700;
+      margin-bottom: 30px;
+    }
+    .table th {
+      color: #a0aab3;
+      font-size: 1.1rem;
+    }
+    .info-box {
+      background: #f7f7f7;
+      padding: 20px;
+      border-radius: 10px;
+    }
+    .info-box p {
+      margin: 0;
+    }
+    .info-box a {
+      color: #45b3ac;
+      text-decoration: none;
+    }
+
+
+/* news later */
+      .newsletter {
+      background: url ('https://mobirise.com/extensions/marketm4/sweet_bakery/assets/images/bakery3-2-1200x800.jpg')o-repeat center center;
+      background-size: cover;
+      padding: 100px 0;
+      color: white;
+      text-align: center;
+      position: relative;
+    }
+
+    .newsletter::before {
+      content: '';
+      background: rgba(0,0,0,0.6);
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+    }
+
+    .newsletter-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .form-control {
+      border-radius: 30px;
+      padding-left: 20px;
+    }
+
+    .btn-subscribe {
+      border-radius: 30px;
+      padding: 10px 30px;
+      background-color: #3dd5c4;
+      border: none;
+    }
+
+    .footer {
+      background-color: #111;
+      color: white;
+      text-align: center;
+      padding: 40px 0 20px 0;
+    }
+
+    .footer a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+
+    .social-icons i {
+      font-size: 20px;
+      margin: 0 10px;
+      color: white;
+    }
+
+    .footer-logo {
+      width: 50px;
+    }
+
+
+
+
+
+
+    .custom-bg {
+  background-image: url('https://mobirise.com/extensions/marketm4/sweet_bakery/assets/images/bakery3-2-1200x800.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative; /* Required for overlay positioning */
+}
+
+/* Optional dark overlay for better text contrast */
+.custom-bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+.newsletter-content {
+  position: relative;
+  z-index: 2;
+  color: white;
+}
